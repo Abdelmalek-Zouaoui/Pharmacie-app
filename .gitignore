@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.db
+database/*.db
+backups/
+invoices/
+reports/*.pdf
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
